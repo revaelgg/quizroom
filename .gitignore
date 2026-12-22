@@ -1,0 +1,6 @@
+node_modules
+dist
+server/quiz.db*
+server/uploads/*
+!server/uploads/.gitkeep
+.env
